@@ -1,4 +1,11 @@
 name: Ping
-on: workflow_dispatch
-jobs:/n  ping:/n    runs-on: ubuntu-latest
-    steps:/n      - run: echo hello
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/ping-test.yml'
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo hello
