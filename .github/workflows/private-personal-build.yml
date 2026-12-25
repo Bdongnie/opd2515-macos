@@ -17,12 +17,13 @@ on:
   workflow_dispatch:
     inputs:
       data_gib:
-        description: "APFS Data seed size in GiB (512GB tablet: 306; 256GB tablet: 128 or 96)"
+        description: "APFS Data seed size in GiB (512GB tablet: 306; 256GB tablet: 150/128/96)"
         required: true
         default: "306"
         type: choice
         options:
           - "306"
+          - "150"
           - "128"
           - "96"
           - "64"
